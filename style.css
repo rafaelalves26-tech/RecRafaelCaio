@@ -1,0 +1,24 @@
+h1{
+    text-align: center;
+    color: aliceblue;
+}
+h2{
+    text-align: right;
+    color: aliceblue;
+}
+a{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    display: block;
+    background-color: aliceblue;
+    text-decoration: none;
+    padding: 1px;
+    width: 200px;
+    border-radius: 8px;
+    border-color: black;
+    margin: 15px auto;
+    border: 2px solid rgb(0, 0, 0);
+}
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeGFde3Sr7Mqww8IOgld2poFrEjiTx12XNXHClfxMLag&s=10")
+}
